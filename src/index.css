@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-accent: #00ff88;
+  --color-green-glow: rgba(0, 255, 136, 0.2);
+  --color-dark-bg: #050505;
+  --color-dark-card: #111111;
+  --color-dark-card-border: #222222;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-dark-bg)] text-white font-sans antialiased;
+  }
+}
+
+.glow-effect {
+  box-shadow: 0 0 20px var(--color-green-glow);
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #00ff88, #00cc66);
+  -webkit-background-clip: text;
+  color: transparent;
+}
